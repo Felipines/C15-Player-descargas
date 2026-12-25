@@ -1,0 +1,7 @@
+OhXjEv4elzEBAn7ec81aJ4yAasPei4VLcTYBpveiQptJVCUU8GyURFjemgJGey6Eg7/p06/WraXtrOzibEy2AQ==
+version=1.0
+numero=516686
+url=https://raw.githubusercontent.com/Felipines/C15-Player-descargas/main/C15-Player-516686.zip
+sha256=0a04eccf5f525887db554db99f1160c620b104ba754b0964594386c0b123f06a
+tamano=1390348
+notas=Primera versión de C15 Player: música intacta hasta el DAC, listas, arrastrar canciones y CD en el Dock.
