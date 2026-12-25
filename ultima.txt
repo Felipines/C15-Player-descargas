@@ -1,7 +1,7 @@
-viBy72W6mYmJXvhperZxJmNwS4KKsy1k0rOMynsVIP6E5DPUWl7GwmvPhd5CLxqCWDDvWohZura1xMklHm2HAw==
-version=1.1
-numero=516723
-url=https://raw.githubusercontent.com/Felipines/C15-Player-descargas/main/C15-Player-516723.zip
-sha256=51f2b42ee791373e97f30e167192a5ab5f78f357138c7b9f7019b96ec41512e5
-tamano=1289817
-notas=Abre música DSD (.dsf y .dff). Icono nuevo.
+Sj+n18l18WM5dF8FArAKiN2Rq6u20zOrdcSqUYY+tHxDXSIi/XwOm5dcQJmeOLjA/CxeDM4P857PajhJ5fmZDw==
+version=1.2
+numero=516806
+url=https://raw.githubusercontent.com/Felipines/C15-Player-descargas/main/C15-Player-516806.zip
+sha256=4b732767938117160ad2872edb1df4dda7fcf1c2929c1f5ce7ba4ada05bd4316
+tamano=1493374
+notas=Buscador de música para Navidrome, ventana de Ajustes y manual dentro del programa.
