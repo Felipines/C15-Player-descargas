@@ -1,7 +1,7 @@
-OhXjEv4elzEBAn7ec81aJ4yAasPei4VLcTYBpveiQptJVCUU8GyURFjemgJGey6Eg7/p06/WraXtrOzibEy2AQ==
-version=1.0
-numero=516686
-url=https://raw.githubusercontent.com/Felipines/C15-Player-descargas/main/C15-Player-516686.zip
-sha256=0a04eccf5f525887db554db99f1160c620b104ba754b0964594386c0b123f06a
-tamano=1390348
-notas=Primera versión de C15 Player: música intacta hasta el DAC, listas, arrastrar canciones y CD en el Dock.
+viBy72W6mYmJXvhperZxJmNwS4KKsy1k0rOMynsVIP6E5DPUWl7GwmvPhd5CLxqCWDDvWohZura1xMklHm2HAw==
+version=1.1
+numero=516723
+url=https://raw.githubusercontent.com/Felipines/C15-Player-descargas/main/C15-Player-516723.zip
+sha256=51f2b42ee791373e97f30e167192a5ab5f78f357138c7b9f7019b96ec41512e5
+tamano=1289817
+notas=Abre música DSD (.dsf y .dff). Icono nuevo.
