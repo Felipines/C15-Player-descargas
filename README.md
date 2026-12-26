@@ -2,7 +2,7 @@
 
 Reproductor de música para Mac, pequeño y gratis. Pone el DAC a la frecuencia de cada canción y le manda la música intacta.
 
-**[Descargar C15 Player 1.2](https://github.com/Felipines/C15-Player-descargas/raw/main/C15-Player-516806.zip)**
+**[Descargar C15 Player 1.3](https://github.com/Felipines/C15-Player-descargas/raw/main/C15-Player-517808.zip)**
 
 Necesita un Mac con chip de Apple (M1 o posterior) y macOS 13 o más nuevo.
 
