@@ -1,7 +1,7 @@
-PiDxDAAbICwpTJHky3197HXh1cFWUKgWZj2RYPNq4YfKz7bi2n9yvUXMlnxh9VsbSxVuKukUKzqRzzRyrjuwAA==
-version=1.3
-numero=517808
-url=https://raw.githubusercontent.com/Felipines/C15-Player-descargas/main/C15-Player-517808.zip
-sha256=0ecf95df29f7d04542695ea015fb025072d793aef9bbcdfc1b5b4b50ee0329b7
-tamano=2779691
-notas=En Navidrome, cada canción enseña su formato y ya no se queda atascado al buscar otra cosa.
+kSHJe5oFJY1z9R7gwwQ1Pp30ApJ5mxY3QwVyqyb0HiXGa+GaEIUX4ODEQkHV868VfXRpUzbnK5AsJP+BDKX7AQ==
+version=1.4
+numero=517825
+url=https://raw.githubusercontent.com/Felipines/C15-Player-descargas/main/C15-Player-517825.zip
+sha256=0f58a9753ab14e7990cebcbd31006cf29289ccc21ecd7d3d2f8edb4e010e612f
+tamano=2778623
+notas=Navidrome se abre a la derecha y la lista se queda debajo: ves lo que vas añadiendo. En el Dock, la portada ya no tapa el C15.
